@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jai Cafe | Guava Fresh Premium Juice</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background Animated Leafs/Droplets -->
+  <div class="floating-leaf" style="top: 15%; left: 32%; animation-delay: 0s;">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17 8C17 13 13 17 8 17C8 17 9.5 13.5 12 11C14.5 8.5 17 8 17 8Z" fill="#388e3c" fill-opacity="0.3"/>
+      <path d="M2 22C2 22 6 18 12 17C18 16 22 10 22 10C22 10 17 11 12 13C7 15 2 22 2 22Z" fill="#4caf50" fill-opacity="0.2"/>
+    </svg>
+  </div>
+  <div class="floating-leaf" style="top: 65%; left: 60%; animation-delay: 3s; animation-duration: 10s;">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17 8C17 13 13 17 8 17C8 17 9.5 13.5 12 11C14.5 8.5 17 8 17 8Z" fill="#388e3c" fill-opacity="0.2"/>
+    </svg>
+  </div>
+
+  <div class="showcase-wrapper">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar glass-panel-dark">
+      <a href="product.html" class="sidebar-logo">
+        <i class="fa-solid fa-leaf"></i> Jai <span>cafe</span>
+      </a>
+      
+      <nav class="sidebar-menu">
+        <a href="product.html" class="menu-item active">
+          <i class="fa-solid fa-house"></i> Home
+        </a>
+        <a href="product.html" class="menu-item">
+          <i class="fa-solid fa-bottle-droplet"></i> Products
+        </a>
+        <a href="#story" class="menu-item">
+          <i class="fa-solid fa-book-open"></i> Our Story
+        </a>
+        <a href="#why-us" class="menu-item">
+          <i class="fa-solid fa-star"></i> Why Choose Us
+        </a>
+        <a href="#gallery" class="menu-item">
+          <i class="fa-solid fa-images"></i> Gallery
+        </a>
+        <a href="login.html" class="menu-item">
+          <i class="fa-solid fa-envelope"></i> Contact
+        </a>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div class="social-links">
+          <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        
+        <div class="info-card glass-panel-dark">
+          <i class="fa-solid fa-seedling"></i>
+          <div>
+            <h4>100% Natural</h4>
+            <p>No Preservatives. Only Pure Goodness.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Container -->
+    <main class="showcase-content">
+      
+      <!-- Top Mobile/Glass Header -->
+      <header class="top-header">
+        <button class="menu-toggle" id="menuToggle">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        
+        <a href="#" class="header-logo-mobile">Jai cafe</a>
+        
+        <a href="login.html" class="header-btn">About Brand</a>
+      </header>
+
+      <!-- Hero Section Columns Grid -->
+      <section class="hero-grid">
+        
+        <!-- Column 1: Details -->
+        <div class="product-details">
+          <h1 class="flavor-title" id="flavorTitle">
+            Guava <span id="flavorAccent">Fresh</span>
+          </h1>
+          <div class="tagline" id="flavorTagline">Fresh | Natural | Healthy</div>
+          <div class="leaf-separator">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          
+          <p class="product-desc" id="flavorDesc">
+            Made from handpicked guavas, Jai Café Guava Fresh is a delicious blend of nature's goodness and refreshing taste. Pure fruit power to revitalize your day.
+          </p>
+          
+          <div class="product-features-stack">
+            
+            <div class="feature-badge-item">
+              <div class="feature-icon-wrapper" id="featIcon1">
+                <i class="fa-solid fa-leaf"></i>
+              </div>
+              <div class="feature-badge-text">
+                <h5 id="featTitle1">100% Natural</h5>
+                <p id="featDesc1">Made from real fruits</p>
+              </div>
+            </div>
+
+            <div class="feature-badge-item">
+              <div class="feature-icon-wrapper" id="featIcon2">
+                <i class="fa-solid fa-flask"></i>
+              </div>
+              <div class="feature-badge-text">
+                <h5 id="featTitle2">No Preservatives</h5>
+                <p id="featDesc2">Pure & Safe</p>
+              </div>
+            </div>
+
+            <div class="feature-badge-item">
+              <div class="feature-icon-wrapper" id="featIcon3">
+                <i class="fa-solid fa-droplet"></i>
+              </div>
+              <div class="feature-badge-text">
+                <h5 id="featTitle3">Rich in Vitamin C</h5>
+                <p id="featDesc3">Goodness in every sip</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Column 2: Center Interactive Bottle Showcase -->
+        <div class="hero-center">
+          
+          <!-- Pulsating Neon Halo Background -->
+          <div class="neon-halo" id="neonHalo"></div>
+          
+          <div class="bottle-showcase-container">
+            
+            <!-- Navigation arrows -->
+            <button class="arrow-nav arrow-prev" id="prevBtn" aria-label="Previous flavor">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            
+            <div class="bottle-frame" id="bottleFrame">
+              <img src="images/guava.jpg" alt="Guava Fresh Bottle" class="bottle-img-main" id="bottleImg">
+            </div>
+            
+            <button class="arrow-nav arrow-next" id="nextBtn" aria-label="Next flavor">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            
+            <!-- Floating indicators -->
+            <div class="center-controls">
+              <a href="#" class="explore-pill glass-panel-dark">
+                Swipe to explore <i class="fa-solid fa-hand-point-up"></i>
+              </a>
+              <div class="pagination-dots" id="paginationDots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Column 3: Flavor Slider Panel -->
+        <div class="flavor-selector-panel">
+          
+          <div class="flavor-stack" id="flavorStack">
+            <div class="flavor-thumbnail active" data-index="0" title="Guava Fresh">
+              <img src="images/guava.jpg" alt="Guava Fresh">
+            </div>
+            <div class="flavor-thumbnail" data-index="1" title="Grape Delight">
+              <img src="images/grape.jpg" alt="Grape Delight">
+            </div>
+            <div class="flavor-thumbnail" data-index="2" title="Mango Fresh">
+              <img src="images/mango.jpg" alt="Mango Fresh">
+            </div>
+            <div class="flavor-thumbnail" data-index="3" title="Kiwi Fresh">
+              <img src="images/kiwi.jpg" alt="Kiwi Fresh">
+            </div>
+            <div class="flavor-thumbnail" data-index="4" title="Pineapple Fresh">
+              <img src="images/pineapple.jpg" alt="Pineapple Fresh">
+            </div>
+          </div>
+
+          <!-- Bottom Right Badge Card -->
+          <div class="coming-soon-card glass-panel-dark">
+            <h4><i class="fa-solid fa-seedling"></i> Coming Soon</h4>
+            <p>Great taste is on its way!</p>
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
